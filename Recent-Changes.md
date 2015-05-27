@@ -9,3 +9,5 @@ Example: 5/5/2015, Commit Update, Added game loop and timing control. Recently c
 --------------------------------------------------------------------
 
 5/26/2015, Initial Code Commit, Today marks the day the code first reached GitHub. This was a literal Copy/Paste of the entire project - useless files and all. 
+
+5/27/2015, Code Reduction, Removed files and folders not necessary for producing a valid, working copy of the game. This was mainly concerning the auto-generated files done by Netbeans. These same files can be reproduced by compiling the Jar file on your local machine. 
